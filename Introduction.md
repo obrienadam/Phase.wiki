@@ -1,8 +1,8 @@
-## About
+# About
 
 Phase is an unstructured finite-volume immersed boundary framework developed in C++. The purpose of the code is to provide a lightweight and simple platform for testing and development of new finite volume methods. A lot of effort has been geared towards developing immersed boundary methods which work in conjunction with modern multiphase methods.
 
-## Basics
+# Basics
 
 One of the primary goals of Phase is to allow the programmer to work as closely as possible to the equations which they are solving. The most important class interfaces in Phase include the Solver interface, used for managing related equations, the FiniteVolumeEquation interface, used for defining, managing and operating on field equations, the FiniteVolumeField interface, used for managing physical quantities in 2D space, and the FiniteVolumeGrid interface, used for defining a discretized space.
 
