@@ -18,3 +18,4 @@ where `rho`, `u`, `mu` and `gradP` are FiniteVolumeField objects. The use of C++
 
 Other, more specialized FiniteVolumeEquation operators are provided for more niche discretizations such as for multiphase flows and immersed boundary methods.
 
+In addition to being as high level as possible in terms of syntax, the code should also be efficient. Parallelism is accomplished through the Message Passing Interface (MPI), and support is provided for a number of popular sparse matrix libraries including Eigen3 (serial only), HYPRE, Petsc and Trilinos. Scaling has been tested up to 64 processes to date, with an average scaling efficiency of 85%. As much as possible, parallelism is abstracted away from the programmer and user. No special input or preliminary domain decomposition is required, simply run Phase with the desired number of processors and everything is taken care of!
