@@ -8,7 +8,7 @@ One of the primary goals of Phase is to allow the programmer to work as closely 
 
 The use of modern C++ interfaces allows for equations in Phase to be defined almost as they're written on paper. For example, to solve the Navier-Stokes momentum equation using a Crank-Nicolson scheme, simply write
 
-    uEqn = (fv::ddt(rho, u) + cn::div(rho, u, u) == cn::laplacian(mu, u) - fv::source(gradP));
+    uEqn = (fv::ddt(rho, u) + cn::div(rho, u, u) == cn::laplacian(mu, u) - source::grad(p));
     uEqn.solve();
 
 where `rho`, `u`, `mu` and `gradP` are FiniteVolumeField objects. The use of C++ templating allows for different field data types to be used with Phase FiniteVolumeEquation objects. Many default finite-volume discretization operators already exist in Phase, however adding custom FiniteVolumeEquation operators is straightforward. If one wishes to define the pressure correction equation, simply write
