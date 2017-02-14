@@ -32,4 +32,4 @@ A multiphase implementation of the Piso solver. Fairly similar, but adds a surfa
 
 Similar to PisoMultiphase, but uses a projection method for momentum/pressure. Executed viaL
 
-   mpirun -np <num procs> phaseFractionalStepMultiphase
+    mpirun -np <num procs> phaseFractionalStepMultiphase
