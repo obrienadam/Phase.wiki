@@ -2,9 +2,9 @@
 
 The purpose of the Solver interface is to group equations, interpolations and auxillary field computations that belong together. For example, the SIMPLE method of Patankar and Spalding involves solving the momentum equation, performing a momentum interpolation to obtain cell face velocities, solving the pressure equation and then correcting the pressures and velocities. The Piso class, derived from the Solver interface, is responsible for ensuring all of these intermediate steps are performed in the correct order.
 
-#Solvers Implemented
+#Implemented Solvers
 
-The following solver classes are currently available, and can be executed via their corresponding modules.
+The following solver classes are currently available, and are available through various executable modules built from Phase.
 
 ##Poisson
 
