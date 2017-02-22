@@ -11,4 +11,4 @@ A `FiniteVolumeField` object must, at minimum, be constructed with a `FiniteVolu
      FiniteVolumeField<Scalar> scalarField(input, grid, "scalar");
      FiniteVolumeField<Vector2D> vectorField(input, grid, "vector");
 
-Additional fields may be constructed through addition, subtracton, multiplication and division of compatible field types. Note that the code makes heavy use of C++ 11 move semantics to ensure this operation is as efficient as possible.
+Additional fields may be constructed through addition, subtracton, multiplication and division of compatible field types. Note that the code makes heavy use of C++ 11 move semantics to ensure these operations are as efficient as possible.
