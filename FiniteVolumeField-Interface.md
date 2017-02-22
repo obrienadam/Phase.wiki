@@ -6,10 +6,9 @@ This class allows for access to either cell-centred or face centred data by pass
 
 #Defining a `FiniteVolumeField` Object
 
-A `FiniteVolumeField` object must, at minimum, be constructed with a `FiniteVolumeField2D` grid reference and a `std::string` to identify it. Optionally, an `Input` object (see examples) may be passed to define boundary information (hence the need for a field name).
-
-For example, using an existing `Input` and `FiniteVolumeGrid2D` object, one can define a scalar and vector field as
+A `FiniteVolumeField` object must, at minimum, be constructed with a `FiniteVolumeField2D` grid reference and a `std::string` to identify it. Optionally, an `Input` object (see examples) may be passed to define boundary information (hence the need for a field name). For example, using an existing `Input` and `FiniteVolumeGrid2D` object, one can define a scalar and vector field as
 
      FiniteVolumeField<Scalar> scalarField(input, grid, "scalar");
      FiniteVolumeField<Vector2D> vectorField(input, grid, "vector");
 
+Additional fields may be constructed through addition, subtracton, multiplication and division of compatible field types. Note that the code makes heavy use of C++ 11 move semantics to ensure this operation is as efficient as possible.
